@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "211942122604",
+    "project_id": "med-app-4510b",
+    "storage_bucket": "med-app-4510b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:211942122604:android:d760a5b592959a9c8da449",
+        "android_client_info": {
+          "package_name": "com.example.medup_art_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAw1D3lEwm7ryiAz_IpCEP-D9rJt1VCHCE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
